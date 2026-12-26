@@ -6,7 +6,7 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#0f172a" />
-  <title>EMBA Badminton Club — Doubles Tactical Trainer v1.6</title>
+  <title>EMBA Badminton Club — Doubles Tactical Trainer v1.7</title>
   <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAMFBMVEX////+/v79/f38/Pz7+/v19fXj4+PAwMCUlJRiYmI8PDwtLS0qKionJychISEZGRnU+k28AAADzklEQVR42t1VT2zaVhh//kPI8dmGKkdjR8rVECrtaAKs642lahg3MpU07cnaGv4oW1VVGyHSmkiTEqDbyC0KaVOOW2rjHtctJTtGCQWOZXFijishIzOUwINw2mGH+WR//r3vfd/v+/3eA+B/+2AUNRCw9QUwpwB4Rz+ERxE4MN0GJLrCNAcw5Bv609mkj0VWjP22FKJgF2/dOEtfJMkeAgYuzrccPcBoI+6NNSRXL8NH2aUwiq+L/Ehune7VYJ02wijAaxNXDgi0C87We6cCZ8Hp6cUqjrQBUTBhrqwDsHKAocz18cQ9qUeiuTUkiNE2BMzxE7m/9w+DKBEisMPONoSHd4v+RGYTpZI23cHZDoADLM4DsPgXiRRmiWUl3NUuirgeTX3JODw363fELgI3V8qHQZxvbcoFLi6qVkiaVYkXun1dyxT3swvAKBUXV+WX9Vs24vrG1myPa9af0yqHcRHQzms7Su1nBuLmncpjO0LUfE7LH6fCEIw2CqkHlAHI5zcRKhl496dmvnaUCt8vHgdJt5PzbsgHSB+YB/iX1dP95tHzvT9vtXOuKFW0UchAU/RpTddP3vyeTkTmZuZ35Hdk34gYFsxEnz6XlYLe1La3XxQra85+ZTMeAXxsLFRqp6e6flrbnf100A4UD0d21GQi/axQklNf4HDAHJAC5MRb9RGwzkUiYR/GDrETPnaiPna3VxJ2eNVwwB7QShKLMZOTqAa7Qzem9V3xqCUUjIJX/1umADmvyO8JOBxAA/zusrr3xzoPhgGwcXBj+Zm+VzkMelzDTgSc9f/YfFvWt6TbcHIYAE5kNEV/mQx+so26tid705NztZFaAOBh82x2yB62wLlyHPdhtDOgvVrjrmaYWpVLceBwAGbkRb7K2AcBpLkgV4HHTgFK+LpYeuQZ7JILNPbXxtvHEDF2kn9NTAn9AOHhm6L0IUZ6Voulb8n+SWCmjFx321ppKdrzWVmpB2mIGp4xK8qvlwIkxEVN3fLxbgTBjWrq5iUAs5g3inqSHUdOUvam9ur7S/owXJwvy1rShzu6OYSAVpCEngNArKmcp0LG+dupVbivFaXuACiKN8XKsr67FAId0sWv5OMg0jnlNsXUk7KWjXfcKSw230+j3OEuMvpDU9frH5SPMTcSC8Yrzhm6xkDrrqAdhle3y79gHU+xAOsc1e3CW6I0JjoTfXBZGOl2G1hvKOTFrO6ZzwHpM9gzCiS6+8J2JdnUyjeZ6G5Wuveab6mIR6RlpGZj4dByPB1ZvyfFEj74b+46i41ysk7aZWGZyf/0kv0HRVhDLPmD6moAAAAASUVORK5CYII=" />
   <style>
     :root {
@@ -894,7 +894,7 @@
   <script id="tactics-db-script">
 /*__TACTICS_DB_START__*/
 window.TACTICS_DB = {
-  "version": "1.6",
+  "version": "1.7",
   "config": {
     "courtLength": 13.4,
     "courtWidth": 6.1,
@@ -1015,6 +1015,16 @@ window.TACTICS_DB = {
       "endH": 0.8,
       "playerHidden": true,
       "attackType": "DOWN"
+    },
+    "POPUP_LIFT": {
+      "label": "Short Defensive Lift (Pop-up)",
+      "short": "Short Lift",
+      "avgSpeed": 9.2,
+      "startH": 0.9,
+      "peakH": 3.1,
+      "endH": 2.35,
+      "playerHidden": true,
+      "attackType": "HIGH"
     }
   },
   "presets": [
@@ -2155,7 +2165,7 @@ window.TACTICS_DB = {
   <div id="helpModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
     <div class="modal-card">
       <div id="helpTitle" class="modal-title">Quick Guide — Doubles Trainer</div>
-      <div class="modal-sub">EMBA Badminton Club · v1.6</div>
+      <div class="modal-sub">EMBA Badminton Club · v1.7</div>
       <div class="help-list">
         <div class="help-item">
           <strong>1. Custom Start (Round 1)</strong>
@@ -2352,7 +2362,7 @@ window.TACTICS_DB = {
 
       <div class="copyright-footer">
         <span>EMBA Badminton Club</span>
-        <span>&copy; Ivanhoe 2026&ndash;2027 &middot; v1.6</span>
+        <span>&copy; Ivanhoe 2026&ndash;2027 &middot; v1.7</span>
       </div>
     </div>
   </div>
@@ -2520,6 +2530,12 @@ window.TACTICS_DB = {
         cz1 = Math.max(effZ0 + 0.22, 1.85);
         cz2 = Math.max(1.78, cz1 - 0.05);
       }
+    } else if (shotType === "POPUP_LIFT") {
+      // Mid-height floating short lift (clears net ~2.6m, drops into our front-midcourt at smashable height)
+      cx1 = fromPt.x + dx * 0.38;
+      cx2 = fromPt.x + dx * 0.84;
+      cz1 = 3.25;
+      cz2 = 2.75;
     } else if (shotType === "CLEAR" || shotType === "LIFT") {
       cx1 = fromPt.x + dx * 0.36;
       cx2 = fromPt.x + dx * 0.86;
@@ -2888,32 +2904,42 @@ window.TACTICS_DB = {
     return { hit: null, missedNote };
   }
 
-  // NEW IN v1.6: Symmetric Mid-Flight Interception for OUR PAIR!
-  // Teaches players to step forward and cut off loose drives, high blocks, and weak opponent replies early above net height.
+  // Time-Clamped Recovery helper (v1.7): prevents opponents from teleporting back to ideal defense after errors/fast shots
+  function clampMoveByTime(fromPt, toPt, availTime, speed, latency = 0.15) {
+    const maxDist = Math.max(0, (availTime - latency) * speed);
+    const d = dist(fromPt, toPt);
+    if (d <= maxDist || d < 0.01) return { x: toPt.x, y: toPt.y };
+    const ratio = maxDist / d;
+    return {
+      x: lerp(fromPt.x, toPt.x, ratio),
+      y: lerp(fromPt.y, toPt.y, ratio)
+    };
+  }
+
+  // Symmetric Mid-Flight Interception for OUR PAIR (v1.7: also cuts off short pop-up lifts early & high!)
   function scanOurMidFlightInterception(oppFlight, ourPlayersPre, oppReplyTarget, tOppShuttle, oppShotType) {
     if (!oppFlight || !oppFlight.crossesNet || oppFlight.isNetFault) return null;
-    // Don't intercept genuine steep defensive smashes flying low at feet
     if (oppShotType === "SMASH") return null;
 
+    const isPopup = oppShotType === "POPUP_LIFT";
     const quickMaxZ = CFG.interceptQuickMaxZ ?? 2.40;
     const standMaxZ = CFG.interceptStandMaxZ ?? 2.70;
     const bodyR = CFG.interceptBodyRadius ?? 0.75;
-    const maxLat = CFG.interceptMaxLateral ?? 1.40;
+    const maxLat = isPopup ? 1.95 : (CFG.interceptMaxLateral ?? 1.40);
 
-    const steps = 22;
+    const steps = 24;
     const tStart = Math.min(0.88, oppFlight.tNet + 0.02);
-    const tEnd = 0.88;
+    const tEnd = isPopup ? 0.95 : 0.88;
     if (tStart >= tEnd) return null;
 
     for (let i = 1; i <= steps; i++) {
       const t = tStart + ((tEnd - tStart) * i) / steps;
       const pt = evalFlight(oppFlight, t);
-      if (pt.x > NX - 0.35 || pt.x < 0.8) continue;
-      if (dist(pt, oppReplyTarget) < 0.70) continue;
+      if (pt.x > NX - 0.35 || pt.x < 1.2) continue;
+      if (dist(pt, oppReplyTarget) < (isPopup ? 0.40 : 0.70)) continue;
 
       const tFly = t * tOppShuttle;
       const maxZ = tFly < 0.35 ? quickMaxZ : standMaxZ;
-      // Only cut off mid-flight if it's an ATTACKABLE contact (>= 1.55m net tape height!)
       if (pt.z < NET_H || pt.z > maxZ) continue;
 
       const ordered = ["P1", "P2"].sort((a, b) => dist(ourPlayersPre[a], pt) - dist(ourPlayersPre[b], pt));
@@ -3285,10 +3311,24 @@ window.TACTICS_DB = {
       const backPos = { x: backX, y: backY };
 
       if (fixedId) {
-        const isFixedFront = isOur ? (fixedPos.x > 3.6) : (fixedPos.x < 9.8);
+        // v1.7 Fix: When attacking from midcourt/forecourt (x >= 3.05m for us, <= 10.35m for opp),
+        // hitter OWNS the front/mid attack and partner drops BEHIND — never running forward across their smash!
+        const isFixedFront = isOur ? (fixedPos.x >= 3.05) : (fixedPos.x <= 10.35);
+        let partnerTarget = isFixedFront ? { ...backPos } : { ...frontPos };
+
+        if (isFixedFront) {
+          if (isOur) {
+            partnerTarget.x = clamp(Math.min(partnerTarget.x, fixedPos.x - 1.45), 1.25, 2.35);
+          } else {
+            partnerTarget.x = clamp(Math.max(partnerTarget.x, fixedPos.x + 1.45), 11.05, 12.15);
+          }
+          // Shade slightly opposite in Y so partner never stands directly behind or crosses hitter's line
+          partnerTarget.y = clamp(3.05 - (fixedPos.y - 3.05) * 0.25, 1.75, 4.35);
+        }
+
         return fixedId === pA.label
-          ? { [pA.label]: fixedPos, [pB.label]: isFixedFront ? backPos : frontPos }
-          : { [pB.label]: fixedPos, [pA.label]: isFixedFront ? backPos : frontPos };
+          ? { [pA.label]: fixedPos, [pB.label]: partnerTarget }
+          : { [pB.label]: fixedPos, [pA.label]: partnerTarget };
       }
 
       const aDistNet = Math.abs(pA.x - NX);
@@ -3795,12 +3835,12 @@ window.TACTICS_DB = {
           shotErrorTriggered = true;
           if (pe.diff >= 0.25 && Math.random() < 0.60) {
             shortPopupGift = true;
-            oppReply = { shot_type: "LIFT", target_zone: "MID_CENTER" };
-            oppReplyProf = { ...DB.shots.LIFT, label: "Short Defensive Lift (Pop-up)", endH: 2.55 };
-            oppReplyTarget = { x: clamp(3.60 + (Math.random() - 0.5) * 0.9, 3.1, 4.3), y: clamp(3.05 + (Math.random() - 0.5) * 1.1, 2.3, 3.8) };
+            oppReply = { shot_type: "POPUP_LIFT", target_zone: "MID_CENTER" };
+            oppReplyProf = DB.shots.POPUP_LIFT;
+            oppReplyTarget = { x: clamp(3.95 + (Math.random() - 0.5) * 0.8, 3.45, 4.55), y: clamp(3.05 + (Math.random() - 0.5) * 1.1, 2.25, 3.85) };
             oppErrorsLog.push({
               tag: "Shot Error: Short Lift Pop-up",
-              detail: `Under ${causeLabel}, opponent underhit their lift right into our midcourt (2.55m high) — step in and SMASH!`
+              detail: `Under ${causeLabel}, opponent popped up a short midcourt lift — step in high and SMASH!`
             });
           } else {
             const preferPassive = oppSmashCheck.allowed && Math.random() < 0.45;
@@ -3814,12 +3854,16 @@ window.TACTICS_DB = {
               });
             } else {
               frontDriveGift = true;
+              const frontOur = ourPosPhase1.P1.x >= ourPosPhase1.P2.x ? ourPosPhase1.P1 : ourPosPhase1.P2;
               oppReply = { shot_type: "DRIVE", target_zone: "FRONT_CENTER" };
-              oppReplyProf = { ...DB.shots.DRIVE, endH: 1.76 };
-              oppReplyTarget = { x: clamp(5.85 + (Math.random() - 0.5) * 0.25, 5.75, 6.15), y: clamp(3.05 + (Math.random() - 0.5) * 0.8, 2.5, 3.6) };
+              oppReplyProf = { ...DB.shots.DRIVE, label: "Loose Flat Drive (Net Gift)", endH: 1.82 };
+              oppReplyTarget = {
+                x: clamp(frontOur.x + 0.35, 5.25, 6.08),
+                y: clamp(frontOur.y + (Math.random() - 0.5) * 0.55, 1.45, 4.65)
+              };
               oppErrorsLog.push({
                 tag: "Tactical Error: Wrong Shot",
-                detail: `Player error (${causeLabel}): drove straight into our front player's racket above the tape!`
+                detail: `Player error (${causeLabel}): floated a loose drive straight onto our front player's racket above the tape!`
               });
             }
           }
@@ -3846,20 +3890,39 @@ window.TACTICS_DB = {
         ourPosPhase2 = { P1: { ...ourPosPhase1.P1 }, P2: { ...ourPosPhase1.P2 } };
         oppPosPhase2 = { O1: { ...oppPosPhase0.O1 }, O2: { ...oppPosPhase0.O2 } };
       } else {
-        // Build opponent flight first so OUR pair can scan for mid-flight interceptions!
-        const oppProbe = buildFlight(effectiveTarget, oppReplyTarget, oppReply.shot_type, arrivalZ, false, false, false, null, oppReplyProf.endH);
+        // v1.7 Fix #2: Force clean net clearance for scripted frontDriveGift so it never silently turns into a deep LIFT!
+        const forcedGiftClearZ = frontDriveGift ? 1.84 : null;
+        const oppProbe = buildFlight(effectiveTarget, oppReplyTarget, oppReply.shot_type, arrivalZ, false, false, false, forcedGiftClearZ, oppReplyProf.endH);
         if (oppProbe.isNetFault && !highEasePunish) {
+          // Integrity Guard: if a scripted shot clipped the net, reset conflicting gift flags & logs cleanly!
+          shortPopupGift = false;
+          frontDriveGift = false;
+          for (let k = oppErrorsLog.length - 1; k >= 0; k--) {
+            if (oppErrorsLog[k].tag.includes("Wrong Shot") || oppErrorsLog[k].tag.includes("Pop-up")) {
+              oppErrorsLog.splice(k, 1);
+            }
+          }
           oppReply = { shot_type: "LIFT", target_zone: "BACK_CENTER" };
           oppReplyProf = DB.shots.LIFT;
           oppReplyTarget = getZoneCenter("BACK_CENTER", "OUR", 0.2);
           oppWinner = false;
           oppFlight = buildFlight(effectiveTarget, oppReplyTarget, "LIFT", arrivalZ, false, false, false, NET_H + 0.2);
         } else {
-          const oppClearZ = (oppWinner || oppProbe.isNetFault) ? Math.max(NET_H + 0.09, oppProbe.zNet - 0.02) : null;
+          const oppClearZ = forcedGiftClearZ !== null
+            ? forcedGiftClearZ
+            : ((oppWinner || oppProbe.isNetFault) ? Math.max(NET_H + 0.09, oppProbe.zNet - 0.02) : null);
           oppFlight = buildFlight(effectiveTarget, oppReplyTarget, oppReply.shot_type, arrivalZ, false, oppWinner, false, oppClearZ, oppReplyProf.endH);
         }
 
-        // Opponent Phase 2 recovery
+        const tOppShuttle = Math.max(0.26, dist(effectiveTarget, oppReplyTarget) / oppReplyProf.avgSpeed);
+
+        // v1.7 Fix #3: Allow OUR mid-flight interception on shortPopupGift as well so the closer/forward player smashes immediately!
+        const ourCut = (!highEasePunish && !oppWinner && !frontDriveGift)
+          ? scanOurMidFlightInterception(oppFlight, { P1: p1Pre, P2: p2Pre }, oppReplyTarget, tOppShuttle, oppReply.shot_type)
+          : null;
+
+        // v1.7 Fix #1: Time-Clamped Opponent Recovery (no instant teleport to ideal defense!)
+        const tReplyActual = ourCut ? ourCut.tFly : tOppShuttle;
         if (posErrorType === "ASLEEP" || posErrorType === "OVER_COMMIT") {
           oppPosPhase2 = { O1: { ...oppPosPhase0.O1 }, O2: { ...oppPosPhase0.O2 } };
         } else {
@@ -3868,34 +3931,33 @@ window.TACTICS_DB = {
           if (posErrorType === "WRONG_FORMATION") {
             oppPostForm = oppPostForm === "SIDE_BY_SIDE" ? "FRONT_BACK" : "SIDE_BY_SIDE";
           }
-          oppPosPhase2 = computeTeamFormationTargets(
+          const idealOpp2 = computeTeamFormationTargets(
             { ...startPlayers.O1, ...oppPosPhase0.O1 },
             { ...startPlayers.O2, ...oppPosPhase0.O2 },
-            "OPP", oppPostForm, oppReplyTarget, "T_POSITION"
+            "OPP", oppPostForm, ourCut ? ourCut.point : oppReplyTarget, "T_POSITION"
           );
+          // Hitter needs 0.25s follow-through recovery; partner reacts after 0.15s
+          oppPosPhase2 = {
+            O1: clampMoveByTime(oppPosPhase0.O1, idealOpp2.O1, tReplyActual, CFG.oppSprintSpeed, oppInterceptorId === "O1" ? 0.25 : 0.15),
+            O2: clampMoveByTime(oppPosPhase0.O2, idealOpp2.O2, tReplyActual, CFG.oppSprintSpeed, oppInterceptorId === "O2" ? 0.25 : 0.15)
+          };
         }
-
-        const tOppShuttle = Math.max(0.26, dist(effectiveTarget, oppReplyTarget) / oppReplyProf.avgSpeed);
-
-        // NEW IN v1.6: Check if OUR front/mid player can intercept opponent's reply mid-flight at attack height!
-        const ourCut = (!highEasePunish && !oppWinner && !shortPopupGift && !frontDriveGift)
-          ? scanOurMidFlightInterception(oppFlight, { P1: p1Pre, P2: p2Pre }, oppReplyTarget, tOppShuttle, oppReply.shot_type)
-          : null;
 
         const openZoneHint = findOpponentOpenZoneHint(oppPosPhase2);
 
         if (ourCut) {
-          // Truncate opponent reply at our interception point — we step in & attack!
           oppFlight = { ...oppFlight, tMax: ourCut.tCut, isGroundDrop: false };
           oppReplyTarget = ourCut.point;
           ourNextHitterId = ourCut.interceptorId;
           ourNextContactZ = ourCut.zContact;
           const canKillCut = canSmashAt(ourCut.point, ourCut.zContact).allowed;
           ourAttackOpportunity = {
-            type: "INTERCEPT",
+            type: shortPopupGift ? "POPUP_INTERCEPT" : "INTERCEPT",
             player: ourCut.interceptorId,
             contactZ: ourCut.zContact,
-            headline: `ATTACK CHANCE! ${ourCut.interceptorId} intercepted at ${ourCut.zContact.toFixed(2)}m`,
+            headline: shortPopupGift
+              ? `ATTACK CHANCE! ${ourCut.interceptorId} stepped in early on the pop-up (${ourCut.zContact.toFixed(2)}m)`
+              : `ATTACK CHANCE! ${ourCut.interceptorId} intercepted at ${ourCut.zContact.toFixed(2)}m`,
             tip: `${canKillCut ? "Smash / Net Kill unlocked" : "Fast flat Drive unlocked"} — ${openZoneHint}!`
           };
           const receiverPos = {
@@ -3920,11 +3982,9 @@ window.TACTICS_DB = {
           if (!highEasePunish && oppCondition === "COMFORTABLE" && (oppReply.shot_type === "SMASH" || oppReply.shot_type === "DRIVE") && ourPick.tMove > tOppShuttle + 0.05) {
             oppWinner = true;
             oppKinematicsNote = `Opponent punished the opening: shuttle flight ${tOppShuttle.toFixed(2)}s vs ${ourNextHitterId} reach ${ourPick.tMove.toFixed(2)}s.`;
-            // Rebuild oppFlight to hit floor on oppWinner
             oppFlight = buildFlight(effectiveTarget, oppReplyTarget, oppReply.shot_type, arrivalZ, false, true, false, Math.max(NET_H + 0.09, oppFlight.zNet - 0.02), oppReplyProf.endH);
           }
 
-          // Highlight attacking chance when opponent fed a Short Lift Pop-up or Front Drive Gift!
           if (!oppWinner && (shortPopupGift || frontDriveGift)) {
             ourAttackOpportunity = {
               type: shortPopupGift ? "POPUP" : "NET_GIFT",
